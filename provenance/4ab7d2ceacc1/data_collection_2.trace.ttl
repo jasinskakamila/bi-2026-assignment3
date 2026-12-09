@@ -1,0 +1,113 @@
+@prefix beam: <http://w3id.org/beam/core#> .
+@prefix bi: <http://w3id.org/beam/ext-bi#> .
+@prefix cr: <http://mlcommons.org/croissant/> .
+@prefix dqv: <http://www.w3.org/ns/dqv#> .
+@prefix mls: <http://www.w3.org/ns/mls#> .
+@prefix pplan: <http://purl.org/net/p-plan#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix qudt: <http://qudt.org/schema/qudt/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix res: <http://tuwien.ac.at/194-01/bi2026/gr37/> .
+@prefix sc: <https://schema.org/> .
+@prefix unit: <http://qudt.org/vocab/unit/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+res:exec_4ab7d2ceacc1_data_collection_2
+    a prov:Activity ;
+    rdfs:label "Describe the datasets"@en ;
+    prov:startedAtTime "2026-12-09T21:09:48+02:00"^^xsd:dateTime ;
+    prov:endedAtTime "2026-12-09T21:09:49+02:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith res:student_a, res:exec_4ab7d2ceacc1_environment ;
+    prov:used res:exec_4ab7d2ceacc1_rawBikeData_file_2 .
+
+res:exec_4ab7d2ceacc1_rawBikeData_file_2
+    a prov:Entity, cr:FileObject ;
+    sc:name "hour.csv" ;
+    sc:contentSize "1156736 B" ;
+    sc:sha256 "e03de4ee4ef4dc376ac6e04bf829673c6269e8eba5c60fa121640fa2f829504f" ;
+    sc:encodingFormat "application/vnd.ms-excel" ;
+    cr:recordSet res:exec_4ab7d2ceacc1_rawBikeData_file_records_2 ;
+    rdfs:comment "Loaded UCI Bike Sharing hourly dataset (hour.csv) for group 37."@en .
+
+res:rawBikeData
+    sc:distribution res:exec_4ab7d2ceacc1_rawBikeData_file_2 .
+
+res:exec_4ab7d2ceacc1_rawBikeData_file_records_2
+    a cr:RecordSet ;
+    cr:field res:exec_4ab7d2ceacc1_rawBikeData_file_field_instant_1_2, res:exec_4ab7d2ceacc1_rawBikeData_file_field_dteday_2_2, res:exec_4ab7d2ceacc1_rawBikeData_file_field_season_3_2, res:exec_4ab7d2ceacc1_rawBikeData_file_field_yr_4_2, res:exec_4ab7d2ceacc1_rawBikeData_file_field_mnth_5_2, res:exec_4ab7d2ceacc1_rawBikeData_file_field_hr_6_2, res:exec_4ab7d2ceacc1_rawBikeData_file_field_holiday_7_2, res:exec_4ab7d2ceacc1_rawBikeData_file_field_weekday_8_2, res:exec_4ab7d2ceacc1_rawBikeData_file_field_workingday_9_2, res:exec_4ab7d2ceacc1_rawBikeData_file_field_weathersit_10_2, res:exec_4ab7d2ceacc1_rawBikeData_file_field_temp_11_2, res:exec_4ab7d2ceacc1_rawBikeData_file_field_atemp_12_2, res:exec_4ab7d2ceacc1_rawBikeData_file_field_hum_13_2, res:exec_4ab7d2ceacc1_rawBikeData_file_field_windspeed_14_2, res:exec_4ab7d2ceacc1_rawBikeData_file_field_casual_15_2, res:exec_4ab7d2ceacc1_rawBikeData_file_field_registered_16_2, res:exec_4ab7d2ceacc1_rawBikeData_file_field_cnt_17_2 .
+
+res:exec_4ab7d2ceacc1_rawBikeData_file_field_instant_1_2
+    a cr:Field ;
+    sc:name "instant" .
+
+res:exec_4ab7d2ceacc1_rawBikeData_file_field_dteday_2_2
+    a cr:Field ;
+    sc:name "dteday" .
+
+res:exec_4ab7d2ceacc1_rawBikeData_file_field_season_3_2
+    a cr:Field ;
+    sc:name "season" .
+
+res:exec_4ab7d2ceacc1_rawBikeData_file_field_yr_4_2
+    a cr:Field ;
+    sc:name "yr" .
+
+res:exec_4ab7d2ceacc1_rawBikeData_file_field_mnth_5_2
+    a cr:Field ;
+    sc:name "mnth" .
+
+res:exec_4ab7d2ceacc1_rawBikeData_file_field_hr_6_2
+    a cr:Field ;
+    sc:name "hr" .
+
+res:exec_4ab7d2ceacc1_rawBikeData_file_field_holiday_7_2
+    a cr:Field ;
+    sc:name "holiday" .
+
+res:exec_4ab7d2ceacc1_rawBikeData_file_field_weekday_8_2
+    a cr:Field ;
+    sc:name "weekday" .
+
+res:exec_4ab7d2ceacc1_rawBikeData_file_field_workingday_9_2
+    a cr:Field ;
+    sc:name "workingday" .
+
+res:exec_4ab7d2ceacc1_rawBikeData_file_field_weathersit_10_2
+    a cr:Field ;
+    sc:name "weathersit" .
+
+res:exec_4ab7d2ceacc1_rawBikeData_file_field_temp_11_2
+    a cr:Field ;
+    sc:name "temp" .
+
+res:exec_4ab7d2ceacc1_rawBikeData_file_field_atemp_12_2
+    a cr:Field ;
+    sc:name "atemp" .
+
+res:exec_4ab7d2ceacc1_rawBikeData_file_field_hum_13_2
+    a cr:Field ;
+    sc:name "hum" .
+
+res:exec_4ab7d2ceacc1_rawBikeData_file_field_windspeed_14_2
+    a cr:Field ;
+    sc:name "windspeed" .
+
+res:exec_4ab7d2ceacc1_rawBikeData_file_field_casual_15_2
+    a cr:Field ;
+    sc:name "casual" .
+
+res:exec_4ab7d2ceacc1_rawBikeData_file_field_registered_16_2
+    a cr:Field ;
+    sc:name "registered" .
+
+res:exec_4ab7d2ceacc1_rawBikeData_file_field_cnt_17_2
+    a cr:Field ;
+    sc:name "cnt" .
+
+res:exec_4ab7d2ceacc1_rawBikeData_file_records_2_rowCount
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_4ab7d2ceacc1_rawBikeData_file_records_2 ;
+    dqv:isMeasurementOf beam:rowCount ;
+    dqv:value "17379"^^xsd:integer ;
+    prov:wasGeneratedBy res:exec_4ab7d2ceacc1_data_collection_2 .
+
