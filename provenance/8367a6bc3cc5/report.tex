@@ -1,0 +1,290 @@
+\documentclass[sigplan,screen,nonacm]{acmart}
+\usepackage{longtable,tabularx,multicol,balance}
+\definecolor{met}{HTML}{1A7F37}
+\definecolor{notmet}{HTML}{CF222E}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\settopmatter{printfolios=true}
+\begin{document}
+\title{BI2026\_Bike\_Sharing\_Demand}
+\subtitle{CRISP-DM project report}
+\author{Student A}
+\affiliation{\department{Student ID 12403751}\country{}}
+\author{Student B}
+\affiliation{\department{Student ID 12240062}\country{}}
+\renewcommand{\shortauthors}{Student A and Student B}
+\keywords{CRISP-DM, provenance, PROV-O}
+\maketitle
+\balance
+
+\section{Run summary}
+This report was generated from the PROV-O execution bundle of run \texttt{8367a6bc3cc5}. The run executed 9 notebook cells without errors. 0 of 0 metrics met their threshold. The project was drawn in the BEAM notation~\cite{beam} with Tool4Boxology~\cite{tool4boxology}; the notebook follows the phases of CRISP-DM~\cite{crispdm} and records every cell's run with PROV-O~\cite{provo}. Appendix~\ref{app:pipeline} lists every cell's run, Appendix~\ref{app:values} the values the cells produced, Appendix~\ref{app:profiles} the data profiles of the tables, and Appendices~\ref{app:environment} and~\ref{app:files} the software environment and the provenance files.
+\par\medskip\noindent\begin{minipage}{\columnwidth}
+\captionof{table}{The run this report is about}
+\small
+\begin{tabularx}{\linewidth}{@{}lY@{}}
+\toprule
+Project & BI2026\_Bike\_Sharing\_Demand (\texttt{res:\allowbreak{}bi2025\_\allowbreak{}project}) \\
+Students & Student A (12403751) and Student B (12240062), group 37 \\
+Run & \texttt{8367a6bc3cc5} \\
+Execution bundle & \texttt{provenance/\allowbreak{}8367a6bc3cc5/\allowbreak{}execution\_\allowbreak{}bundle.\allowbreak{}ttl} (1,284 triples) \\
+Generated & 2026-12-14 19:46:28+01:00 \\
+Git commit & \texttt{22a89832\allowbreak{}e38dba63\allowbreak{}1dcf4f3e\allowbreak{}ab596c3b\allowbreak{}d49bc667} \\
+Environment & Python 3.12.1 on Windows-11-10.0.26300-SP0 \\
+\bottomrule
+\end{tabularx}
+\end{minipage}\par\medskip
+
+\section{Business understanding}
+\subsection{Stakeholders}
+\par\medskip\noindent\begin{minipage}{\columnwidth}
+\captionof{table}{The project's stakeholders and the cells each of them ran}
+\small
+\begin{tabularx}{\linewidth}{@{}L{1.6cm}L{2cm}Y@{}}
+\toprule
+\textbf{Name} & \textbf{IRI} & \textbf{Cells run} \\
+\midrule
+Student A & \texttt{res:\allowbreak{}student\_\allowbreak{}a} & Describe the datasets, Load \& Explore Data, Split Data \\
+Student B & \texttt{res:\allowbreak{}student\_\allowbreak{}b} & Clean \& Select Features, Engineer Domain Features \\
+\bottomrule
+\end{tabularx}
+\end{minipage}\par\medskip
+
+\subsection{Business objectives}
+\begin{itemize}
+\item \textbf{Predict Hourly Bike Demand}
+\begin{itemize}
+\item Accurate Hourly Demand Forecasts (measured by MAE (Hourly Rentals); RMSE (Hourly Rentals)): \emph{not evaluated}
+\end{itemize}
+\end{itemize}
+\subsection{Technical objectives}
+\begin{itemize}
+\item \textbf{Hourly Rental Regression Model}
+\end{itemize}
+\subsection{Risks}
+\begin{itemize}
+\item \textbf{Extreme Weather \& Holiday Spikes}, impact Medium/High Impact, likelihood Medium likelihood
+\begin{itemize}
+\item Accurate Hourly Demand Forecasts (measured by MAE (Hourly Rentals); RMSE (Hourly Rentals)): \emph{not evaluated}
+\end{itemize}
+\end{itemize}
+\section{Data understanding}
+The data profiles of the tables the cells produced from these datasets are in Appendix~\ref{app:profiles}.
+\subsection{Source datasets}
+\paragraph{Bike Sharing Dataset}
+Hourly bike rental data (hour.csv) from Capital Bikeshare with seasonal, calendar, weather, and user count attributes (cnt) for predicting hourly demand. Source:~\cite{data:rawBikeData}.
+\par\medskip\noindent\begin{minipage}{\columnwidth}
+\captionof{table}{Source dataset: Bike Sharing Dataset}
+\small
+\begin{tabularx}{\linewidth}{@{}lY@{}}
+\toprule
+Dataset & \texttt{res:\allowbreak{}rawBikeData} \\
+URL & \url{https://archive.ics.uci.edu/dataset/275/bike+sharing+dataset} \\
+License & \url{https://creativecommons.org/licenses/by/4.0/} \\
+File & \texttt{hour.\allowbreak{}csv} \\
+Size & 1156736 B, 17,379 rows, 17 columns \\
+SHA-256 & \texttt{e03de4ee\allowbreak{}4ef4dc37\allowbreak{}6ac6e04b\allowbreak{}f829673c\allowbreak{}6269e8eb\allowbreak{}a5c60fa1\allowbreak{}21640fa2\allowbreak{}f829504f} \\
+Note & Loaded UCI Bike Sharing hourly dataset (hour.csv) for group 37. \\
+\bottomrule
+\end{tabularx}
+\end{minipage}\par\medskip
+
+\section{Evaluation}
+0 of 0 metrics met their threshold. The values they were computed from, and where those came from, are in Appendix~\ref{app:values}.
+\emph{None.}
+
+\begin{thebibliography}{99}
+\bibitem{beam} F.~J. Ekaputra, A. Prock, and E. Kiesling. 2025. Towards Supporting AI System Engineering with an Extended Boxology Notation. In \emph{KG-STAR Workshop at ESWC 2025} (CEUR Workshop Proceedings, Vol.~4018). \url{https://ceur-ws.org/Vol-4018/}
+\bibitem{tool4boxology} J.~E. Bendler, Y. Chudasama, M. Forghani, E. Iglesias, D. Purohit, J. Roney, A. ten Teije, F. van Harmelen, and M.-E. Vidal. 2026. Tool4Boxology: A Semantic Toolbox for Constructing and Analysing Neuro-Symbolic Architectures. In \emph{The Semantic Web: 23rd European Semantic Web Conference, ESWC 2026}. Springer, 191--211. \url{https://doi.org/10.1007/978-3-032-25159-6_11}
+\bibitem{crispdm} P. Chapman, J. Clinton, R. Kerber, T. Khabaza, T. Reinartz, C. Shearer, and R. Wirth. 2000. \emph{CRISP-DM 1.0: Step-by-step data mining guide}. SPSS.
+\bibitem{provo} T. Lebo, S. Sahoo, and D. McGuinness (Eds.). 2013. \emph{PROV-O: The PROV Ontology}. W3C Recommendation. \url{https://www.w3.org/TR/prov-o/}
+\bibitem{data:rawBikeData} \emph{Bike Sharing Dataset}. Dataset. \url{https://archive.ics.uci.edu/dataset/275/bike+sharing+dataset} License: \url{https://creativecommons.org/licenses/by/4.0/}
+\end{thebibliography}
+\appendix
+\onecolumn
+\section{Pipeline execution}\label{app:pipeline}
+Every cell's run is a \texttt{prov:Activity}; the values it produces are entities generated by it. Times are wall-clock start times; CPU is the cell's CPU time in seconds.
+{\footnotesize
+\begin{longtable}{@{}L{3cm}L{2.3cm}L{2.2cm}rrL{4.4cm}@{}}
+\toprule
+\textbf{Cell} & \textbf{Phase} & \textbf{By} & \textbf{Start} & \textbf{CPU s} & \textbf{Inputs $\rightarrow$ outputs} \\
+\midrule
+\endhead
+Describe the datasets & Data Understanding & Student A & 19:46:09 & -- & hour.csv $\rightarrow$ -- \\
+Load \& Explore Data & Data Understanding & Student A & 19:46:13 & 0.01562 & hour.csv $\rightarrow$ explored\_\allowbreak{}data \\
+Clean \& Select Features & Data Preparation & Student B & 19:46:16 & 0.01562 & explored\_\allowbreak{}data $\rightarrow$ cleaned\_\allowbreak{}data \\
+Engineer Domain Features & Data Preparation & Student B & 19:46:19 & 0 & cleaned\_\allowbreak{}data $\rightarrow$ prepared\_\allowbreak{}data \\
+Split Data & Data Preparation & Student A & 19:46:23 & 0 & prepared\_\allowbreak{}data $\rightarrow$ train\_\allowbreak{}val\_\allowbreak{}test\_\allowbreak{}splits \\
+Train \& Tune Model & Modeling & -- & 19:46:25 & 0 & train\_\allowbreak{}val\_\allowbreak{}test\_\allowbreak{}splits $\rightarrow$ -- \\
+Evaluate Model & Evaluation & -- & 19:46:25 & 0 & -- $\rightarrow$ -- \\
+Deployment Assessment & Deployment & -- & 19:46:26 & 0 & -- $\rightarrow$ -- \\
+Compile results & Results & -- & 19:46:27 & 0 & explored\_\allowbreak{}data, cleaned\_\allowbreak{}data, prepared\_\allowbreak{}data, train\_\allowbreak{}val\_\allowbreak{}test\_\allowbreak{}splits $\rightarrow$ -- \\
+\bottomrule
+\end{longtable}}
+
+\subsection{Notes recorded with the runs}
+\begin{description}
+\item[{Load \& Explore Data}] Loaded hour.csv (17,379 rows, 17 columns) into explored\_data for data understanding.
+\item[{Clean \& Select Features}] Deduplicated explored\_data and excluded instant, casual, registered, and dteday to avoid post-hoc leakage from casual + registered == cnt.
+\item[{Engineer Domain Features}] Engineered hr\_sin, hr\_cos, workingday\_rush\_hour, temp\_atemp\_diff, and temp\_hum\_ratio in prepared\_data from cleaned\_data.
+\item[{Split Data}] Created chronological 70/15/15 train, validation, and test splits from prepared\_data without shuffling to preserve hourly time-series ordering.
+\end{description}
+\section{Values produced}\label{app:values}
+Each value a cell produced, the cell that generated it, what it was derived from, and the first 12 hex digits of its SHA-256 fingerprint.
+{\footnotesize
+\begin{longtable}{@{}L{2.8cm}L{2.8cm}L{3cm}L{2cm}L{4cm}@{}}
+\toprule
+\textbf{Value} & \textbf{Generated by} & \textbf{Derived from} & \textbf{SHA-256} & \textbf{Description} \\
+\midrule
+\endhead
+\texttt{explored\_\allowbreak{}data} & Load \& Explore Data & hour.csv & \texttt{3d2d5dbb6a4d} & -- \\
+\texttt{cleaned\_\allowbreak{}data} & Clean \& Select Features & explored\_\allowbreak{}data & \texttt{2880b6b4725b} & -- \\
+\texttt{prepared\_\allowbreak{}data} & Engineer Domain Features & cleaned\_\allowbreak{}data & \texttt{d3b5a5a53f5d} & -- \\
+\texttt{train\_\allowbreak{}val\_\allowbreak{}test\_\allowbreak{}splits} & Split Data & prepared\_\allowbreak{}data & \texttt{e454f8907b80} & -- \\
+\bottomrule
+\end{longtable}}
+
+\section{Data profiles}\label{app:profiles}
+The columns of every table a cell produced (Croissant) and the statistics computed on them (DQV measurements).
+\subsection{explored\_data}
+17,379 rows, 17 columns; generated by Load \& Explore Data.
+{\footnotesize
+\begin{longtable}{@{}llrrr@{}}
+\toprule
+\textbf{Column} & \textbf{Type} & \textbf{Missing} & \textbf{Mean} & \textbf{Median} \\
+\midrule
+\endhead
+\texttt{instant} & Integer & 0 & 8690 & 8690 \\
+\texttt{dteday} & Text & 0 & -- & -- \\
+\texttt{season} & Integer & 0 & 2.502 & 3 \\
+\texttt{yr} & Integer & 0 & 0.5026 & 1 \\
+\texttt{mnth} & Integer & 0 & 6.538 & 7 \\
+\texttt{hr} & Integer & 0 & 11.55 & 12 \\
+\texttt{holiday} & Integer & 0 & 0.02877 & 0 \\
+\texttt{weekday} & Integer & 0 & 3.004 & 3 \\
+\texttt{workingday} & Integer & 0 & 0.6827 & 1 \\
+\texttt{weathersit} & Integer & 0 & 1.425 & 1 \\
+\texttt{temp} & Float & 0 & 0.497 & 0.5 \\
+\texttt{atemp} & Float & 0 & 0.4758 & 0.4848 \\
+\texttt{hum} & Float & 0 & 0.6272 & 0.63 \\
+\texttt{windspeed} & Float & 0 & 0.1901 & 0.194 \\
+\texttt{casual} & Integer & 0 & 35.68 & 17 \\
+\texttt{registered} & Integer & 0 & 153.8 & 115 \\
+\texttt{cnt} & Integer & 0 & 189.5 & 142 \\
+\bottomrule
+\end{longtable}}
+
+\subsection{cleaned\_data}
+17,379 rows, 13 columns; generated by Clean \& Select Features.
+{\footnotesize
+\begin{longtable}{@{}llrrr@{}}
+\toprule
+\textbf{Column} & \textbf{Type} & \textbf{Missing} & \textbf{Mean} & \textbf{Median} \\
+\midrule
+\endhead
+\texttt{season} & Integer & 0 & 2.502 & 3 \\
+\texttt{yr} & Integer & 0 & 0.5026 & 1 \\
+\texttt{mnth} & Integer & 0 & 6.538 & 7 \\
+\texttt{hr} & Integer & 0 & 11.55 & 12 \\
+\texttt{holiday} & Integer & 0 & 0.02877 & 0 \\
+\texttt{weekday} & Integer & 0 & 3.004 & 3 \\
+\texttt{workingday} & Integer & 0 & 0.6827 & 1 \\
+\texttt{weathersit} & Integer & 0 & 1.425 & 1 \\
+\texttt{temp} & Float & 0 & 0.497 & 0.5 \\
+\texttt{atemp} & Float & 0 & 0.4758 & 0.4848 \\
+\texttt{hum} & Float & 0 & 0.6272 & 0.63 \\
+\texttt{windspeed} & Float & 0 & 0.1901 & 0.194 \\
+\texttt{cnt} & Integer & 0 & 189.5 & 142 \\
+\bottomrule
+\end{longtable}}
+
+\subsection{prepared\_data}
+17,379 rows, 18 columns; generated by Engineer Domain Features.
+{\footnotesize
+\begin{longtable}{@{}llrrr@{}}
+\toprule
+\textbf{Column} & \textbf{Type} & \textbf{Missing} & \textbf{Mean} & \textbf{Median} \\
+\midrule
+\endhead
+\texttt{season} & Integer & 0 & 2.502 & 3 \\
+\texttt{yr} & Integer & 0 & 0.5026 & 1 \\
+\texttt{mnth} & Integer & 0 & 6.538 & 7 \\
+\texttt{hr} & Integer & 0 & 11.55 & 12 \\
+\texttt{holiday} & Integer & 0 & 0.02877 & 0 \\
+\texttt{weekday} & Integer & 0 & 3.004 & 3 \\
+\texttt{workingday} & Integer & 0 & 0.6827 & 1 \\
+\texttt{weathersit} & Integer & 0 & 1.425 & 1 \\
+\texttt{temp} & Float & 0 & 0.497 & 0.5 \\
+\texttt{atemp} & Float & 0 & 0.4758 & 0.4848 \\
+\texttt{hum} & Float & 0 & 0.6272 & 0.63 \\
+\texttt{windspeed} & Float & 0 & 0.1901 & 0.194 \\
+\texttt{cnt} & Integer & 0 & 189.5 & 142 \\
+\texttt{hr\_\allowbreak{}sin} & Float & 0 & -0.004509 & 0 \\
+\texttt{hr\_\allowbreak{}cos} & Float & 0 & -0.003346 & -1.837e-16 \\
+\texttt{workingday\_\allowbreak{}rush\_\allowbreak{}hour} & Integer & 0 & 0.1716 & 0 \\
+\texttt{temp\_\allowbreak{}atemp\_\allowbreak{}diff} & Float & 0 & 0.02121 & 0.02 \\
+\texttt{temp\_\allowbreak{}hum\_\allowbreak{}ratio} & Float & 0 & 0.8982 & 0.7619 \\
+\bottomrule
+\end{longtable}}
+
+\section{Software environment}\label{app:environment}
+Python 3.12.1 on Windows-11-10.0.26300-SP0, with these imported packages:
+\begin{multicols}{3}\footnotesize
+asttokens \hfill 3.0.0\\
+colorama \hfill 0.4.6\\
+comm \hfill 0.2.2\\
+debugpy \hfill 1.8.12\\
+decorator \hfill 5.1.1\\
+Django \hfill 5.0\\
+executing \hfill 2.2.0\\
+ipykernel \hfill 6.29.5\\
+ipython \hfill 8.31.0\\
+isodate \hfill 0.7.2\\
+jedi \hfill 0.19.2\\
+jupyter\_client \hfill 8.6.3\\
+jupyter\_core \hfill 5.7.2\\
+numpy \hfill 1.26.4\\
+packaging \hfill 24.2\\
+pandas \hfill 2.3.3\\
+parso \hfill 0.8.4\\
+platformdirs \hfill 4.3.6\\
+prompt\_toolkit \hfill 3.0.50\\
+psutil \hfill 6.1.1\\
+pure\_eval \hfill 0.2.3\\
+Pygments \hfill 2.19.1\\
+pyparsing \hfill 3.2.0\\
+python-dateutil \hfill 2.9.0.post0\\
+pytz \hfill 2024.1\\
+pyzmq \hfill 26.2.0\\
+rdflib \hfill 6.2.0\\
+setuptools \hfill 65.4.0\\
+six \hfill 1.16.0\\
+SPARQLWrapper \hfill 2.0.0\\
+stack-data \hfill 0.6.3\\
+starvers \hfill 0.8.5\\
+tornado \hfill 6.4.2\\
+traitlets \hfill 5.14.3\\
+wcwidth \hfill 0.2.13\\
+\end{multicols}
+\section{Provenance files}\label{app:files}
+The traces this report was made from, in \texttt{provenance/\allowbreak{}8367a6bc3cc5}.
+{\small
+\begin{longtable}{@{}lr@{}}
+\toprule
+\textbf{File} & \textbf{Bytes} \\
+\midrule
+\endhead
+\texttt{01\_\allowbreak{}loadExploreData.\allowbreak{}trace.\allowbreak{}ttl} & 20,292 \\
+\texttt{02\_\allowbreak{}cleanSelectFeatures.\allowbreak{}trace.\allowbreak{}ttl} & 16,568 \\
+\texttt{03\_\allowbreak{}engineerDomainFeatures.\allowbreak{}trace.\allowbreak{}ttl} & 22,749 \\
+\texttt{04\_\allowbreak{}splitData.\allowbreak{}trace.\allowbreak{}ttl} & 1732 \\
+\texttt{05\_\allowbreak{}trainTuneModel.\allowbreak{}trace.\allowbreak{}ttl} & 1149 \\
+\texttt{06\_\allowbreak{}evaluateModel.\allowbreak{}trace.\allowbreak{}ttl} & 1087 \\
+\texttt{07\_\allowbreak{}deploymentAssessment.\allowbreak{}trace.\allowbreak{}ttl} & 1108 \\
+\texttt{compile\_\allowbreak{}results.\allowbreak{}trace.\allowbreak{}ttl} & 1178 \\
+\texttt{data\_\allowbreak{}collection.\allowbreak{}trace.\allowbreak{}ttl} & 4535 \\
+\texttt{execution\_\allowbreak{}bundle.\allowbreak{}ttl} & 72,910 \\
+\bottomrule
+\end{longtable}}
+
+\end{document}

@@ -1,0 +1,1711 @@
+@prefix beam: <http://w3id.org/beam/core#> .
+@prefix bi: <http://w3id.org/beam/ext-bi#> .
+@prefix cr: <http://mlcommons.org/croissant/> .
+@prefix dqv: <http://www.w3.org/ns/dqv#> .
+@prefix mls: <http://www.w3.org/ns/mls#> .
+@prefix pplan: <http://purl.org/net/p-plan#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix qudt: <http://qudt.org/schema/qudt/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix res: <http://tuwien.ac.at/194-01/bi2026/gr37/> .
+@prefix sc: <https://schema.org/> .
+@prefix unit: <http://qudt.org/vocab/unit/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+res:bundle_cd398805adca
+    a prov:Bundle, prov:Entity ;
+    rdfs:label "BI2026_Bike_Sharing_Demand execution bundle, run cd398805adca"@en ;
+    prov:wasDerivedFrom res:bi2025_project ;
+    prov:generatedAtTime "2026-12-14T19:47:52+01:00"^^xsd:dateTime ;
+    prov:wasAttributedTo res:student_a, res:student_b ;
+    beam:gitCommit "22a89832e38dba631dcf4f3eab596c3bd49bc667" .
+
+res:exec_cd398805adca_environment
+    a prov:SoftwareAgent, sc:SoftwareApplication ;
+    sc:name "Python" ;
+    sc:softwareVersion "3.12.1" ;
+    sc:operatingSystem "Windows-11-10.0.26300-SP0" ;
+    sc:softwareRequirements res:exec_cd398805adca_environment_Django, res:exec_cd398805adca_environment_Pygments, res:exec_cd398805adca_environment_SPARQLWrapper, res:exec_cd398805adca_environment_asttokens, res:exec_cd398805adca_environment_colorama, res:exec_cd398805adca_environment_comm, res:exec_cd398805adca_environment_debugpy, res:exec_cd398805adca_environment_decorator, res:exec_cd398805adca_environment_executing, res:exec_cd398805adca_environment_ipykernel, res:exec_cd398805adca_environment_ipython, res:exec_cd398805adca_environment_isodate, res:exec_cd398805adca_environment_jedi, res:exec_cd398805adca_environment_jupyter_client, res:exec_cd398805adca_environment_jupyter_core, res:exec_cd398805adca_environment_numpy, res:exec_cd398805adca_environment_packaging, res:exec_cd398805adca_environment_pandas, res:exec_cd398805adca_environment_parso, res:exec_cd398805adca_environment_platformdirs, res:exec_cd398805adca_environment_prompt_toolkit, res:exec_cd398805adca_environment_psutil, res:exec_cd398805adca_environment_pure_eval, res:exec_cd398805adca_environment_pyparsing, res:exec_cd398805adca_environment_python_dateutil, res:exec_cd398805adca_environment_pytz, res:exec_cd398805adca_environment_pyzmq, res:exec_cd398805adca_environment_rdflib, res:exec_cd398805adca_environment_setuptools, res:exec_cd398805adca_environment_six, res:exec_cd398805adca_environment_stack_data, res:exec_cd398805adca_environment_starvers, res:exec_cd398805adca_environment_tornado, res:exec_cd398805adca_environment_traitlets, res:exec_cd398805adca_environment_wcwidth .
+
+res:exec_cd398805adca_environment_Django
+    a sc:SoftwareApplication ;
+    sc:name "Django" ;
+    sc:softwareVersion "5.0" .
+
+res:exec_cd398805adca_environment_Pygments
+    a sc:SoftwareApplication ;
+    sc:name "Pygments" ;
+    sc:softwareVersion "2.19.1" .
+
+res:exec_cd398805adca_environment_SPARQLWrapper
+    a sc:SoftwareApplication ;
+    sc:name "SPARQLWrapper" ;
+    sc:softwareVersion "2.0.0" .
+
+res:exec_cd398805adca_environment_asttokens
+    a sc:SoftwareApplication ;
+    sc:name "asttokens" ;
+    sc:softwareVersion "3.0.0" .
+
+res:exec_cd398805adca_environment_colorama
+    a sc:SoftwareApplication ;
+    sc:name "colorama" ;
+    sc:softwareVersion "0.4.6" .
+
+res:exec_cd398805adca_environment_comm
+    a sc:SoftwareApplication ;
+    sc:name "comm" ;
+    sc:softwareVersion "0.2.2" .
+
+res:exec_cd398805adca_environment_debugpy
+    a sc:SoftwareApplication ;
+    sc:name "debugpy" ;
+    sc:softwareVersion "1.8.12" .
+
+res:exec_cd398805adca_environment_decorator
+    a sc:SoftwareApplication ;
+    sc:name "decorator" ;
+    sc:softwareVersion "5.1.1" .
+
+res:exec_cd398805adca_environment_executing
+    a sc:SoftwareApplication ;
+    sc:name "executing" ;
+    sc:softwareVersion "2.2.0" .
+
+res:exec_cd398805adca_environment_ipykernel
+    a sc:SoftwareApplication ;
+    sc:name "ipykernel" ;
+    sc:softwareVersion "6.29.5" .
+
+res:exec_cd398805adca_environment_ipython
+    a sc:SoftwareApplication ;
+    sc:name "ipython" ;
+    sc:softwareVersion "8.31.0" .
+
+res:exec_cd398805adca_environment_isodate
+    a sc:SoftwareApplication ;
+    sc:name "isodate" ;
+    sc:softwareVersion "0.7.2" .
+
+res:exec_cd398805adca_environment_jedi
+    a sc:SoftwareApplication ;
+    sc:name "jedi" ;
+    sc:softwareVersion "0.19.2" .
+
+res:exec_cd398805adca_environment_jupyter_client
+    a sc:SoftwareApplication ;
+    sc:name "jupyter_client" ;
+    sc:softwareVersion "8.6.3" .
+
+res:exec_cd398805adca_environment_jupyter_core
+    a sc:SoftwareApplication ;
+    sc:name "jupyter_core" ;
+    sc:softwareVersion "5.7.2" .
+
+res:exec_cd398805adca_environment_numpy
+    a sc:SoftwareApplication ;
+    sc:name "numpy" ;
+    sc:softwareVersion "1.26.4" .
+
+res:exec_cd398805adca_environment_packaging
+    a sc:SoftwareApplication ;
+    sc:name "packaging" ;
+    sc:softwareVersion "24.2" .
+
+res:exec_cd398805adca_environment_pandas
+    a sc:SoftwareApplication ;
+    sc:name "pandas" ;
+    sc:softwareVersion "2.3.3" .
+
+res:exec_cd398805adca_environment_parso
+    a sc:SoftwareApplication ;
+    sc:name "parso" ;
+    sc:softwareVersion "0.8.4" .
+
+res:exec_cd398805adca_environment_platformdirs
+    a sc:SoftwareApplication ;
+    sc:name "platformdirs" ;
+    sc:softwareVersion "4.3.6" .
+
+res:exec_cd398805adca_environment_prompt_toolkit
+    a sc:SoftwareApplication ;
+    sc:name "prompt_toolkit" ;
+    sc:softwareVersion "3.0.50" .
+
+res:exec_cd398805adca_environment_psutil
+    a sc:SoftwareApplication ;
+    sc:name "psutil" ;
+    sc:softwareVersion "6.1.1" .
+
+res:exec_cd398805adca_environment_pure_eval
+    a sc:SoftwareApplication ;
+    sc:name "pure_eval" ;
+    sc:softwareVersion "0.2.3" .
+
+res:exec_cd398805adca_environment_pyparsing
+    a sc:SoftwareApplication ;
+    sc:name "pyparsing" ;
+    sc:softwareVersion "3.2.0" .
+
+res:exec_cd398805adca_environment_python_dateutil
+    a sc:SoftwareApplication ;
+    sc:name "python-dateutil" ;
+    sc:softwareVersion "2.9.0.post0" .
+
+res:exec_cd398805adca_environment_pytz
+    a sc:SoftwareApplication ;
+    sc:name "pytz" ;
+    sc:softwareVersion "2024.1" .
+
+res:exec_cd398805adca_environment_pyzmq
+    a sc:SoftwareApplication ;
+    sc:name "pyzmq" ;
+    sc:softwareVersion "26.2.0" .
+
+res:exec_cd398805adca_environment_rdflib
+    a sc:SoftwareApplication ;
+    sc:name "rdflib" ;
+    sc:softwareVersion "6.2.0" .
+
+res:exec_cd398805adca_environment_setuptools
+    a sc:SoftwareApplication ;
+    sc:name "setuptools" ;
+    sc:softwareVersion "65.4.0" .
+
+res:exec_cd398805adca_environment_six
+    a sc:SoftwareApplication ;
+    sc:name "six" ;
+    sc:softwareVersion "1.16.0" .
+
+res:exec_cd398805adca_environment_stack_data
+    a sc:SoftwareApplication ;
+    sc:name "stack-data" ;
+    sc:softwareVersion "0.6.3" .
+
+res:exec_cd398805adca_environment_starvers
+    a sc:SoftwareApplication ;
+    sc:name "starvers" ;
+    sc:softwareVersion "0.8.5" .
+
+res:exec_cd398805adca_environment_tornado
+    a sc:SoftwareApplication ;
+    sc:name "tornado" ;
+    sc:softwareVersion "6.4.2" .
+
+res:exec_cd398805adca_environment_traitlets
+    a sc:SoftwareApplication ;
+    sc:name "traitlets" ;
+    sc:softwareVersion "5.14.3" .
+
+res:exec_cd398805adca_environment_wcwidth
+    a sc:SoftwareApplication ;
+    sc:name "wcwidth" ;
+    sc:softwareVersion "0.2.13" .
+
+res:bi2025_project
+    beam:hasStakeholder res:student_a, res:student_b ;
+    bi:hasStudent res:student_a, res:student_b ;
+    bi:groupNumber "37" .
+
+res:student_a
+    a bi:Student, beam:Stakeholder, prov:Person ;
+    rdfs:label "Student A"@en ;
+    bi:studentRole bi:StudentA ;
+    bi:studentId "12403751" .
+
+res:student_b
+    a bi:Student, beam:Stakeholder, prov:Person ;
+    rdfs:label "Student B"@en ;
+    bi:studentRole bi:StudentB ;
+    bi:studentId "12240062" .
+
+res:exec_cd398805adca_data_collection
+    a prov:Activity ;
+    rdfs:label "Describe the datasets"@en ;
+    prov:startedAtTime "2026-12-14T19:47:37+01:00"^^xsd:dateTime ;
+    prov:endedAtTime "2026-12-14T19:47:37+01:00"^^xsd:dateTime ;
+    prov:wasAssociatedWith res:student_a, res:exec_cd398805adca_environment ;
+    prov:used res:exec_cd398805adca_rawBikeData_file .
+
+res:exec_cd398805adca_rawBikeData_file
+    a prov:Entity, cr:FileObject ;
+    sc:name "hour.csv" ;
+    sc:contentSize "1156736 B" ;
+    sc:sha256 "e03de4ee4ef4dc376ac6e04bf829673c6269e8eba5c60fa121640fa2f829504f" ;
+    sc:encodingFormat "application/vnd.ms-excel" ;
+    cr:recordSet res:exec_cd398805adca_rawBikeData_file_records ;
+    rdfs:comment "Loaded UCI Bike Sharing hourly dataset (hour.csv) for group 37."@en .
+
+res:rawBikeData
+    sc:distribution res:exec_cd398805adca_rawBikeData_file .
+
+res:exec_cd398805adca_rawBikeData_file_records
+    a cr:RecordSet ;
+    cr:field res:exec_cd398805adca_rawBikeData_file_field_instant_1, res:exec_cd398805adca_rawBikeData_file_field_dteday_2, res:exec_cd398805adca_rawBikeData_file_field_season_3, res:exec_cd398805adca_rawBikeData_file_field_yr_4, res:exec_cd398805adca_rawBikeData_file_field_mnth_5, res:exec_cd398805adca_rawBikeData_file_field_hr_6, res:exec_cd398805adca_rawBikeData_file_field_holiday_7, res:exec_cd398805adca_rawBikeData_file_field_weekday_8, res:exec_cd398805adca_rawBikeData_file_field_workingday_9, res:exec_cd398805adca_rawBikeData_file_field_weathersit_10, res:exec_cd398805adca_rawBikeData_file_field_temp_11, res:exec_cd398805adca_rawBikeData_file_field_atemp_12, res:exec_cd398805adca_rawBikeData_file_field_hum_13, res:exec_cd398805adca_rawBikeData_file_field_windspeed_14, res:exec_cd398805adca_rawBikeData_file_field_casual_15, res:exec_cd398805adca_rawBikeData_file_field_registered_16, res:exec_cd398805adca_rawBikeData_file_field_cnt_17 .
+
+res:exec_cd398805adca_rawBikeData_file_field_instant_1
+    a cr:Field ;
+    sc:name "instant" .
+
+res:exec_cd398805adca_rawBikeData_file_field_dteday_2
+    a cr:Field ;
+    sc:name "dteday" .
+
+res:exec_cd398805adca_rawBikeData_file_field_season_3
+    a cr:Field ;
+    sc:name "season" .
+
+res:exec_cd398805adca_rawBikeData_file_field_yr_4
+    a cr:Field ;
+    sc:name "yr" .
+
+res:exec_cd398805adca_rawBikeData_file_field_mnth_5
+    a cr:Field ;
+    sc:name "mnth" .
+
+res:exec_cd398805adca_rawBikeData_file_field_hr_6
+    a cr:Field ;
+    sc:name "hr" .
+
+res:exec_cd398805adca_rawBikeData_file_field_holiday_7
+    a cr:Field ;
+    sc:name "holiday" .
+
+res:exec_cd398805adca_rawBikeData_file_field_weekday_8
+    a cr:Field ;
+    sc:name "weekday" .
+
+res:exec_cd398805adca_rawBikeData_file_field_workingday_9
+    a cr:Field ;
+    sc:name "workingday" .
+
+res:exec_cd398805adca_rawBikeData_file_field_weathersit_10
+    a cr:Field ;
+    sc:name "weathersit" .
+
+res:exec_cd398805adca_rawBikeData_file_field_temp_11
+    a cr:Field ;
+    sc:name "temp" .
+
+res:exec_cd398805adca_rawBikeData_file_field_atemp_12
+    a cr:Field ;
+    sc:name "atemp" .
+
+res:exec_cd398805adca_rawBikeData_file_field_hum_13
+    a cr:Field ;
+    sc:name "hum" .
+
+res:exec_cd398805adca_rawBikeData_file_field_windspeed_14
+    a cr:Field ;
+    sc:name "windspeed" .
+
+res:exec_cd398805adca_rawBikeData_file_field_casual_15
+    a cr:Field ;
+    sc:name "casual" .
+
+res:exec_cd398805adca_rawBikeData_file_field_registered_16
+    a cr:Field ;
+    sc:name "registered" .
+
+res:exec_cd398805adca_rawBikeData_file_field_cnt_17
+    a cr:Field ;
+    sc:name "cnt" .
+
+res:exec_cd398805adca_rawBikeData_file_records_rowCount
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_rawBikeData_file_records ;
+    dqv:isMeasurementOf beam:rowCount ;
+    dqv:value "17379"^^xsd:integer ;
+    prov:wasGeneratedBy res:exec_cd398805adca_data_collection .
+
+res:exec_cd398805adca_01_loadExploreData
+    a prov:Activity, pplan:Activity ;
+    rdfs:label "Load & Explore Data"@en ;
+    pplan:correspondsToStep res:loadExploreData ;
+    prov:startedAtTime "2026-12-14T19:47:39+01:00"^^xsd:dateTime ;
+    prov:endedAtTime "2026-12-14T19:47:39+01:00"^^xsd:dateTime ;
+    beam:cpuSeconds "0.015625"^^xsd:decimal ;
+    prov:used res:exec_cd398805adca_rawBikeData_file ;
+    prov:wasAssociatedWith res:student_a, res:exec_cd398805adca_environment ;
+    rdfs:comment "phase: data_understanding; status: ok"@en ;
+    rdfs:comment "Loaded hour.csv (17,379 rows, 17 columns) into explored_data for data understanding."@en .
+
+res:exec_cd398805adca_exploredData
+    a prov:Entity, pplan:Entity, sc:Dataset ;
+    pplan:correspondsToVariable res:exploredData ;
+    prov:wasGeneratedBy res:exec_cd398805adca_01_loadExploreData ;
+    prov:wasDerivedFrom res:exec_cd398805adca_rawBikeData_file ;
+    prov:generatedAtTime "2026-12-14T19:47:39+01:00"^^xsd:dateTime ;
+    cr:recordSet res:exec_cd398805adca_exploredData_records ;
+    sc:sha256 "3d2d5dbb6a4dff338173ec0826217c1b8bc71251fc8d97a80f4306d6af2cb336" .
+
+res:exec_cd398805adca_exploredData_records
+    a cr:RecordSet ;
+    cr:field res:exec_cd398805adca_exploredData_field_instant, res:exec_cd398805adca_exploredData_field_dteday, res:exec_cd398805adca_exploredData_field_season, res:exec_cd398805adca_exploredData_field_yr, res:exec_cd398805adca_exploredData_field_mnth, res:exec_cd398805adca_exploredData_field_hr, res:exec_cd398805adca_exploredData_field_holiday, res:exec_cd398805adca_exploredData_field_weekday, res:exec_cd398805adca_exploredData_field_workingday, res:exec_cd398805adca_exploredData_field_weathersit, res:exec_cd398805adca_exploredData_field_temp, res:exec_cd398805adca_exploredData_field_atemp, res:exec_cd398805adca_exploredData_field_hum, res:exec_cd398805adca_exploredData_field_windspeed, res:exec_cd398805adca_exploredData_field_casual, res:exec_cd398805adca_exploredData_field_registered, res:exec_cd398805adca_exploredData_field_cnt .
+
+res:exec_cd398805adca_exploredData_records_rowCount
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_exploredData_records ;
+    dqv:isMeasurementOf beam:rowCount ;
+    dqv:value "17379"^^xsd:integer ;
+    prov:wasGeneratedBy res:exec_cd398805adca_01_loadExploreData .
+
+res:exec_cd398805adca_exploredData_field_instant
+    a cr:Field ;
+    sc:name "instant" ;
+    cr:dataType sc:Integer .
+
+res:exec_cd398805adca_exploredData_field_instant_missingValues
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_exploredData_field_instant ;
+    dqv:isMeasurementOf beam:missingValues ;
+    dqv:value "0"^^xsd:integer ;
+    prov:wasGeneratedBy res:exec_cd398805adca_01_loadExploreData .
+
+res:exec_cd398805adca_exploredData_field_instant_mean
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_exploredData_field_instant ;
+    dqv:isMeasurementOf beam:mean ;
+    dqv:value "8690.0"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_01_loadExploreData .
+
+res:exec_cd398805adca_exploredData_field_instant_median
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_exploredData_field_instant ;
+    dqv:isMeasurementOf beam:median ;
+    dqv:value "8690.0"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_01_loadExploreData .
+
+res:exec_cd398805adca_exploredData_field_dteday
+    a cr:Field ;
+    sc:name "dteday" ;
+    cr:dataType sc:Text .
+
+res:exec_cd398805adca_exploredData_field_dteday_missingValues
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_exploredData_field_dteday ;
+    dqv:isMeasurementOf beam:missingValues ;
+    dqv:value "0"^^xsd:integer ;
+    prov:wasGeneratedBy res:exec_cd398805adca_01_loadExploreData .
+
+res:exec_cd398805adca_exploredData_field_season
+    a cr:Field ;
+    sc:name "season" ;
+    cr:dataType sc:Integer .
+
+res:exec_cd398805adca_exploredData_field_season_missingValues
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_exploredData_field_season ;
+    dqv:isMeasurementOf beam:missingValues ;
+    dqv:value "0"^^xsd:integer ;
+    prov:wasGeneratedBy res:exec_cd398805adca_01_loadExploreData .
+
+res:exec_cd398805adca_exploredData_field_season_mean
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_exploredData_field_season ;
+    dqv:isMeasurementOf beam:mean ;
+    dqv:value "2.5016399102364923"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_01_loadExploreData .
+
+res:exec_cd398805adca_exploredData_field_season_median
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_exploredData_field_season ;
+    dqv:isMeasurementOf beam:median ;
+    dqv:value "3.0"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_01_loadExploreData .
+
+res:exec_cd398805adca_exploredData_field_yr
+    a cr:Field ;
+    sc:name "yr" ;
+    cr:dataType sc:Integer .
+
+res:exec_cd398805adca_exploredData_field_yr_missingValues
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_exploredData_field_yr ;
+    dqv:isMeasurementOf beam:missingValues ;
+    dqv:value "0"^^xsd:integer ;
+    prov:wasGeneratedBy res:exec_cd398805adca_01_loadExploreData .
+
+res:exec_cd398805adca_exploredData_field_yr_mean
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_exploredData_field_yr ;
+    dqv:isMeasurementOf beam:mean ;
+    dqv:value "0.5025605615973301"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_01_loadExploreData .
+
+res:exec_cd398805adca_exploredData_field_yr_median
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_exploredData_field_yr ;
+    dqv:isMeasurementOf beam:median ;
+    dqv:value "1.0"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_01_loadExploreData .
+
+res:exec_cd398805adca_exploredData_field_mnth
+    a cr:Field ;
+    sc:name "mnth" ;
+    cr:dataType sc:Integer .
+
+res:exec_cd398805adca_exploredData_field_mnth_missingValues
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_exploredData_field_mnth ;
+    dqv:isMeasurementOf beam:missingValues ;
+    dqv:value "0"^^xsd:integer ;
+    prov:wasGeneratedBy res:exec_cd398805adca_01_loadExploreData .
+
+res:exec_cd398805adca_exploredData_field_mnth_mean
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_exploredData_field_mnth ;
+    dqv:isMeasurementOf beam:mean ;
+    dqv:value "6.537775476149376"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_01_loadExploreData .
+
+res:exec_cd398805adca_exploredData_field_mnth_median
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_exploredData_field_mnth ;
+    dqv:isMeasurementOf beam:median ;
+    dqv:value "7.0"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_01_loadExploreData .
+
+res:exec_cd398805adca_exploredData_field_hr
+    a cr:Field ;
+    sc:name "hr" ;
+    cr:dataType sc:Integer .
+
+res:exec_cd398805adca_exploredData_field_hr_missingValues
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_exploredData_field_hr ;
+    dqv:isMeasurementOf beam:missingValues ;
+    dqv:value "0"^^xsd:integer ;
+    prov:wasGeneratedBy res:exec_cd398805adca_01_loadExploreData .
+
+res:exec_cd398805adca_exploredData_field_hr_mean
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_exploredData_field_hr ;
+    dqv:isMeasurementOf beam:mean ;
+    dqv:value "11.546751826917545"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_01_loadExploreData .
+
+res:exec_cd398805adca_exploredData_field_hr_median
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_exploredData_field_hr ;
+    dqv:isMeasurementOf beam:median ;
+    dqv:value "12.0"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_01_loadExploreData .
+
+res:exec_cd398805adca_exploredData_field_holiday
+    a cr:Field ;
+    sc:name "holiday" ;
+    cr:dataType sc:Integer .
+
+res:exec_cd398805adca_exploredData_field_holiday_missingValues
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_exploredData_field_holiday ;
+    dqv:isMeasurementOf beam:missingValues ;
+    dqv:value "0"^^xsd:integer ;
+    prov:wasGeneratedBy res:exec_cd398805adca_01_loadExploreData .
+
+res:exec_cd398805adca_exploredData_field_holiday_mean
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_exploredData_field_holiday ;
+    dqv:isMeasurementOf beam:mean ;
+    dqv:value "0.028770355026181024"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_01_loadExploreData .
+
+res:exec_cd398805adca_exploredData_field_holiday_median
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_exploredData_field_holiday ;
+    dqv:isMeasurementOf beam:median ;
+    dqv:value "0.0"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_01_loadExploreData .
+
+res:exec_cd398805adca_exploredData_field_weekday
+    a cr:Field ;
+    sc:name "weekday" ;
+    cr:dataType sc:Integer .
+
+res:exec_cd398805adca_exploredData_field_weekday_missingValues
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_exploredData_field_weekday ;
+    dqv:isMeasurementOf beam:missingValues ;
+    dqv:value "0"^^xsd:integer ;
+    prov:wasGeneratedBy res:exec_cd398805adca_01_loadExploreData .
+
+res:exec_cd398805adca_exploredData_field_weekday_mean
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_exploredData_field_weekday ;
+    dqv:isMeasurementOf beam:mean ;
+    dqv:value "3.003682605443351"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_01_loadExploreData .
+
+res:exec_cd398805adca_exploredData_field_weekday_median
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_exploredData_field_weekday ;
+    dqv:isMeasurementOf beam:median ;
+    dqv:value "3.0"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_01_loadExploreData .
+
+res:exec_cd398805adca_exploredData_field_workingday
+    a cr:Field ;
+    sc:name "workingday" ;
+    cr:dataType sc:Integer .
+
+res:exec_cd398805adca_exploredData_field_workingday_missingValues
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_exploredData_field_workingday ;
+    dqv:isMeasurementOf beam:missingValues ;
+    dqv:value "0"^^xsd:integer ;
+    prov:wasGeneratedBy res:exec_cd398805adca_01_loadExploreData .
+
+res:exec_cd398805adca_exploredData_field_workingday_mean
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_exploredData_field_workingday ;
+    dqv:isMeasurementOf beam:mean ;
+    dqv:value "0.6827205247712756"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_01_loadExploreData .
+
+res:exec_cd398805adca_exploredData_field_workingday_median
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_exploredData_field_workingday ;
+    dqv:isMeasurementOf beam:median ;
+    dqv:value "1.0"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_01_loadExploreData .
+
+res:exec_cd398805adca_exploredData_field_weathersit
+    a cr:Field ;
+    sc:name "weathersit" ;
+    cr:dataType sc:Integer .
+
+res:exec_cd398805adca_exploredData_field_weathersit_missingValues
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_exploredData_field_weathersit ;
+    dqv:isMeasurementOf beam:missingValues ;
+    dqv:value "0"^^xsd:integer ;
+    prov:wasGeneratedBy res:exec_cd398805adca_01_loadExploreData .
+
+res:exec_cd398805adca_exploredData_field_weathersit_mean
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_exploredData_field_weathersit ;
+    dqv:isMeasurementOf beam:mean ;
+    dqv:value "1.425283387997008"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_01_loadExploreData .
+
+res:exec_cd398805adca_exploredData_field_weathersit_median
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_exploredData_field_weathersit ;
+    dqv:isMeasurementOf beam:median ;
+    dqv:value "1.0"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_01_loadExploreData .
+
+res:exec_cd398805adca_exploredData_field_temp
+    a cr:Field ;
+    sc:name "temp" ;
+    cr:dataType sc:Float .
+
+res:exec_cd398805adca_exploredData_field_temp_missingValues
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_exploredData_field_temp ;
+    dqv:isMeasurementOf beam:missingValues ;
+    dqv:value "0"^^xsd:integer ;
+    prov:wasGeneratedBy res:exec_cd398805adca_01_loadExploreData .
+
+res:exec_cd398805adca_exploredData_field_temp_mean
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_exploredData_field_temp ;
+    dqv:isMeasurementOf beam:mean ;
+    dqv:value "0.4969871684216583"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_01_loadExploreData .
+
+res:exec_cd398805adca_exploredData_field_temp_median
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_exploredData_field_temp ;
+    dqv:isMeasurementOf beam:median ;
+    dqv:value "0.5"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_01_loadExploreData .
+
+res:exec_cd398805adca_exploredData_field_atemp
+    a cr:Field ;
+    sc:name "atemp" ;
+    cr:dataType sc:Float .
+
+res:exec_cd398805adca_exploredData_field_atemp_missingValues
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_exploredData_field_atemp ;
+    dqv:isMeasurementOf beam:missingValues ;
+    dqv:value "0"^^xsd:integer ;
+    prov:wasGeneratedBy res:exec_cd398805adca_01_loadExploreData .
+
+res:exec_cd398805adca_exploredData_field_atemp_mean
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_exploredData_field_atemp ;
+    dqv:isMeasurementOf beam:mean ;
+    dqv:value "0.4757751021347604"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_01_loadExploreData .
+
+res:exec_cd398805adca_exploredData_field_atemp_median
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_exploredData_field_atemp ;
+    dqv:isMeasurementOf beam:median ;
+    dqv:value "0.4848"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_01_loadExploreData .
+
+res:exec_cd398805adca_exploredData_field_hum
+    a cr:Field ;
+    sc:name "hum" ;
+    cr:dataType sc:Float .
+
+res:exec_cd398805adca_exploredData_field_hum_missingValues
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_exploredData_field_hum ;
+    dqv:isMeasurementOf beam:missingValues ;
+    dqv:value "0"^^xsd:integer ;
+    prov:wasGeneratedBy res:exec_cd398805adca_01_loadExploreData .
+
+res:exec_cd398805adca_exploredData_field_hum_mean
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_exploredData_field_hum ;
+    dqv:isMeasurementOf beam:mean ;
+    dqv:value "0.6272288394038783"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_01_loadExploreData .
+
+res:exec_cd398805adca_exploredData_field_hum_median
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_exploredData_field_hum ;
+    dqv:isMeasurementOf beam:median ;
+    dqv:value "0.63"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_01_loadExploreData .
+
+res:exec_cd398805adca_exploredData_field_windspeed
+    a cr:Field ;
+    sc:name "windspeed" ;
+    cr:dataType sc:Float .
+
+res:exec_cd398805adca_exploredData_field_windspeed_missingValues
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_exploredData_field_windspeed ;
+    dqv:isMeasurementOf beam:missingValues ;
+    dqv:value "0"^^xsd:integer ;
+    prov:wasGeneratedBy res:exec_cd398805adca_01_loadExploreData .
+
+res:exec_cd398805adca_exploredData_field_windspeed_mean
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_exploredData_field_windspeed ;
+    dqv:isMeasurementOf beam:mean ;
+    dqv:value "0.1900976063064618"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_01_loadExploreData .
+
+res:exec_cd398805adca_exploredData_field_windspeed_median
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_exploredData_field_windspeed ;
+    dqv:isMeasurementOf beam:median ;
+    dqv:value "0.194"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_01_loadExploreData .
+
+res:exec_cd398805adca_exploredData_field_casual
+    a cr:Field ;
+    sc:name "casual" ;
+    cr:dataType sc:Integer .
+
+res:exec_cd398805adca_exploredData_field_casual_missingValues
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_exploredData_field_casual ;
+    dqv:isMeasurementOf beam:missingValues ;
+    dqv:value "0"^^xsd:integer ;
+    prov:wasGeneratedBy res:exec_cd398805adca_01_loadExploreData .
+
+res:exec_cd398805adca_exploredData_field_casual_mean
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_exploredData_field_casual ;
+    dqv:isMeasurementOf beam:mean ;
+    dqv:value "35.67621842453536"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_01_loadExploreData .
+
+res:exec_cd398805adca_exploredData_field_casual_median
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_exploredData_field_casual ;
+    dqv:isMeasurementOf beam:median ;
+    dqv:value "17.0"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_01_loadExploreData .
+
+res:exec_cd398805adca_exploredData_field_registered
+    a cr:Field ;
+    sc:name "registered" ;
+    cr:dataType sc:Integer .
+
+res:exec_cd398805adca_exploredData_field_registered_missingValues
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_exploredData_field_registered ;
+    dqv:isMeasurementOf beam:missingValues ;
+    dqv:value "0"^^xsd:integer ;
+    prov:wasGeneratedBy res:exec_cd398805adca_01_loadExploreData .
+
+res:exec_cd398805adca_exploredData_field_registered_mean
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_exploredData_field_registered ;
+    dqv:isMeasurementOf beam:mean ;
+    dqv:value "153.78686920996606"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_01_loadExploreData .
+
+res:exec_cd398805adca_exploredData_field_registered_median
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_exploredData_field_registered ;
+    dqv:isMeasurementOf beam:median ;
+    dqv:value "115.0"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_01_loadExploreData .
+
+res:exec_cd398805adca_exploredData_field_cnt
+    a cr:Field ;
+    sc:name "cnt" ;
+    cr:dataType sc:Integer .
+
+res:exec_cd398805adca_exploredData_field_cnt_missingValues
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_exploredData_field_cnt ;
+    dqv:isMeasurementOf beam:missingValues ;
+    dqv:value "0"^^xsd:integer ;
+    prov:wasGeneratedBy res:exec_cd398805adca_01_loadExploreData .
+
+res:exec_cd398805adca_exploredData_field_cnt_mean
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_exploredData_field_cnt ;
+    dqv:isMeasurementOf beam:mean ;
+    dqv:value "189.46308763450142"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_01_loadExploreData .
+
+res:exec_cd398805adca_exploredData_field_cnt_median
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_exploredData_field_cnt ;
+    dqv:isMeasurementOf beam:median ;
+    dqv:value "142.0"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_01_loadExploreData .
+
+res:exec_cd398805adca_02_cleanSelectFeatures
+    a prov:Activity, pplan:Activity ;
+    rdfs:label "Clean & Select Features"@en ;
+    pplan:correspondsToStep res:cleanSelectFeatures ;
+    prov:startedAtTime "2026-12-14T19:47:41+01:00"^^xsd:dateTime ;
+    prov:endedAtTime "2026-12-14T19:47:42+01:00"^^xsd:dateTime ;
+    beam:cpuSeconds "0.015625"^^xsd:decimal ;
+    prov:used res:exec_cd398805adca_exploredData ;
+    prov:wasAssociatedWith res:student_b, res:exec_cd398805adca_environment ;
+    rdfs:comment "phase: data_preparation; status: ok"@en ;
+    rdfs:comment "Deduplicated explored_data and excluded instant, casual, registered, and dteday to avoid post-hoc leakage from casual + registered == cnt."@en .
+
+res:exec_cd398805adca_cleanedData
+    a prov:Entity, pplan:Entity, sc:Dataset ;
+    pplan:correspondsToVariable res:cleanedData ;
+    prov:wasGeneratedBy res:exec_cd398805adca_02_cleanSelectFeatures ;
+    prov:wasDerivedFrom res:exec_cd398805adca_exploredData ;
+    prov:generatedAtTime "2026-12-14T19:47:42+01:00"^^xsd:dateTime ;
+    cr:recordSet res:exec_cd398805adca_cleanedData_records ;
+    sc:sha256 "2880b6b4725bbbdab0437dffc288dfa6c4697e1e738d4cb2bc75c09740852a79" .
+
+res:exec_cd398805adca_cleanedData_records
+    a cr:RecordSet ;
+    cr:field res:exec_cd398805adca_cleanedData_field_season, res:exec_cd398805adca_cleanedData_field_yr, res:exec_cd398805adca_cleanedData_field_mnth, res:exec_cd398805adca_cleanedData_field_hr, res:exec_cd398805adca_cleanedData_field_holiday, res:exec_cd398805adca_cleanedData_field_weekday, res:exec_cd398805adca_cleanedData_field_workingday, res:exec_cd398805adca_cleanedData_field_weathersit, res:exec_cd398805adca_cleanedData_field_temp, res:exec_cd398805adca_cleanedData_field_atemp, res:exec_cd398805adca_cleanedData_field_hum, res:exec_cd398805adca_cleanedData_field_windspeed, res:exec_cd398805adca_cleanedData_field_cnt .
+
+res:exec_cd398805adca_cleanedData_records_rowCount
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_cleanedData_records ;
+    dqv:isMeasurementOf beam:rowCount ;
+    dqv:value "17379"^^xsd:integer ;
+    prov:wasGeneratedBy res:exec_cd398805adca_02_cleanSelectFeatures .
+
+res:exec_cd398805adca_cleanedData_field_season
+    a cr:Field ;
+    sc:name "season" ;
+    cr:dataType sc:Integer .
+
+res:exec_cd398805adca_cleanedData_field_season_missingValues
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_cleanedData_field_season ;
+    dqv:isMeasurementOf beam:missingValues ;
+    dqv:value "0"^^xsd:integer ;
+    prov:wasGeneratedBy res:exec_cd398805adca_02_cleanSelectFeatures .
+
+res:exec_cd398805adca_cleanedData_field_season_mean
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_cleanedData_field_season ;
+    dqv:isMeasurementOf beam:mean ;
+    dqv:value "2.5016399102364923"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_02_cleanSelectFeatures .
+
+res:exec_cd398805adca_cleanedData_field_season_median
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_cleanedData_field_season ;
+    dqv:isMeasurementOf beam:median ;
+    dqv:value "3.0"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_02_cleanSelectFeatures .
+
+res:exec_cd398805adca_cleanedData_field_yr
+    a cr:Field ;
+    sc:name "yr" ;
+    cr:dataType sc:Integer .
+
+res:exec_cd398805adca_cleanedData_field_yr_missingValues
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_cleanedData_field_yr ;
+    dqv:isMeasurementOf beam:missingValues ;
+    dqv:value "0"^^xsd:integer ;
+    prov:wasGeneratedBy res:exec_cd398805adca_02_cleanSelectFeatures .
+
+res:exec_cd398805adca_cleanedData_field_yr_mean
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_cleanedData_field_yr ;
+    dqv:isMeasurementOf beam:mean ;
+    dqv:value "0.5025605615973301"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_02_cleanSelectFeatures .
+
+res:exec_cd398805adca_cleanedData_field_yr_median
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_cleanedData_field_yr ;
+    dqv:isMeasurementOf beam:median ;
+    dqv:value "1.0"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_02_cleanSelectFeatures .
+
+res:exec_cd398805adca_cleanedData_field_mnth
+    a cr:Field ;
+    sc:name "mnth" ;
+    cr:dataType sc:Integer .
+
+res:exec_cd398805adca_cleanedData_field_mnth_missingValues
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_cleanedData_field_mnth ;
+    dqv:isMeasurementOf beam:missingValues ;
+    dqv:value "0"^^xsd:integer ;
+    prov:wasGeneratedBy res:exec_cd398805adca_02_cleanSelectFeatures .
+
+res:exec_cd398805adca_cleanedData_field_mnth_mean
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_cleanedData_field_mnth ;
+    dqv:isMeasurementOf beam:mean ;
+    dqv:value "6.537775476149376"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_02_cleanSelectFeatures .
+
+res:exec_cd398805adca_cleanedData_field_mnth_median
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_cleanedData_field_mnth ;
+    dqv:isMeasurementOf beam:median ;
+    dqv:value "7.0"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_02_cleanSelectFeatures .
+
+res:exec_cd398805adca_cleanedData_field_hr
+    a cr:Field ;
+    sc:name "hr" ;
+    cr:dataType sc:Integer .
+
+res:exec_cd398805adca_cleanedData_field_hr_missingValues
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_cleanedData_field_hr ;
+    dqv:isMeasurementOf beam:missingValues ;
+    dqv:value "0"^^xsd:integer ;
+    prov:wasGeneratedBy res:exec_cd398805adca_02_cleanSelectFeatures .
+
+res:exec_cd398805adca_cleanedData_field_hr_mean
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_cleanedData_field_hr ;
+    dqv:isMeasurementOf beam:mean ;
+    dqv:value "11.546751826917545"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_02_cleanSelectFeatures .
+
+res:exec_cd398805adca_cleanedData_field_hr_median
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_cleanedData_field_hr ;
+    dqv:isMeasurementOf beam:median ;
+    dqv:value "12.0"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_02_cleanSelectFeatures .
+
+res:exec_cd398805adca_cleanedData_field_holiday
+    a cr:Field ;
+    sc:name "holiday" ;
+    cr:dataType sc:Integer .
+
+res:exec_cd398805adca_cleanedData_field_holiday_missingValues
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_cleanedData_field_holiday ;
+    dqv:isMeasurementOf beam:missingValues ;
+    dqv:value "0"^^xsd:integer ;
+    prov:wasGeneratedBy res:exec_cd398805adca_02_cleanSelectFeatures .
+
+res:exec_cd398805adca_cleanedData_field_holiday_mean
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_cleanedData_field_holiday ;
+    dqv:isMeasurementOf beam:mean ;
+    dqv:value "0.028770355026181024"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_02_cleanSelectFeatures .
+
+res:exec_cd398805adca_cleanedData_field_holiday_median
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_cleanedData_field_holiday ;
+    dqv:isMeasurementOf beam:median ;
+    dqv:value "0.0"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_02_cleanSelectFeatures .
+
+res:exec_cd398805adca_cleanedData_field_weekday
+    a cr:Field ;
+    sc:name "weekday" ;
+    cr:dataType sc:Integer .
+
+res:exec_cd398805adca_cleanedData_field_weekday_missingValues
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_cleanedData_field_weekday ;
+    dqv:isMeasurementOf beam:missingValues ;
+    dqv:value "0"^^xsd:integer ;
+    prov:wasGeneratedBy res:exec_cd398805adca_02_cleanSelectFeatures .
+
+res:exec_cd398805adca_cleanedData_field_weekday_mean
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_cleanedData_field_weekday ;
+    dqv:isMeasurementOf beam:mean ;
+    dqv:value "3.003682605443351"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_02_cleanSelectFeatures .
+
+res:exec_cd398805adca_cleanedData_field_weekday_median
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_cleanedData_field_weekday ;
+    dqv:isMeasurementOf beam:median ;
+    dqv:value "3.0"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_02_cleanSelectFeatures .
+
+res:exec_cd398805adca_cleanedData_field_workingday
+    a cr:Field ;
+    sc:name "workingday" ;
+    cr:dataType sc:Integer .
+
+res:exec_cd398805adca_cleanedData_field_workingday_missingValues
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_cleanedData_field_workingday ;
+    dqv:isMeasurementOf beam:missingValues ;
+    dqv:value "0"^^xsd:integer ;
+    prov:wasGeneratedBy res:exec_cd398805adca_02_cleanSelectFeatures .
+
+res:exec_cd398805adca_cleanedData_field_workingday_mean
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_cleanedData_field_workingday ;
+    dqv:isMeasurementOf beam:mean ;
+    dqv:value "0.6827205247712756"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_02_cleanSelectFeatures .
+
+res:exec_cd398805adca_cleanedData_field_workingday_median
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_cleanedData_field_workingday ;
+    dqv:isMeasurementOf beam:median ;
+    dqv:value "1.0"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_02_cleanSelectFeatures .
+
+res:exec_cd398805adca_cleanedData_field_weathersit
+    a cr:Field ;
+    sc:name "weathersit" ;
+    cr:dataType sc:Integer .
+
+res:exec_cd398805adca_cleanedData_field_weathersit_missingValues
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_cleanedData_field_weathersit ;
+    dqv:isMeasurementOf beam:missingValues ;
+    dqv:value "0"^^xsd:integer ;
+    prov:wasGeneratedBy res:exec_cd398805adca_02_cleanSelectFeatures .
+
+res:exec_cd398805adca_cleanedData_field_weathersit_mean
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_cleanedData_field_weathersit ;
+    dqv:isMeasurementOf beam:mean ;
+    dqv:value "1.425283387997008"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_02_cleanSelectFeatures .
+
+res:exec_cd398805adca_cleanedData_field_weathersit_median
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_cleanedData_field_weathersit ;
+    dqv:isMeasurementOf beam:median ;
+    dqv:value "1.0"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_02_cleanSelectFeatures .
+
+res:exec_cd398805adca_cleanedData_field_temp
+    a cr:Field ;
+    sc:name "temp" ;
+    cr:dataType sc:Float .
+
+res:exec_cd398805adca_cleanedData_field_temp_missingValues
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_cleanedData_field_temp ;
+    dqv:isMeasurementOf beam:missingValues ;
+    dqv:value "0"^^xsd:integer ;
+    prov:wasGeneratedBy res:exec_cd398805adca_02_cleanSelectFeatures .
+
+res:exec_cd398805adca_cleanedData_field_temp_mean
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_cleanedData_field_temp ;
+    dqv:isMeasurementOf beam:mean ;
+    dqv:value "0.4969871684216583"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_02_cleanSelectFeatures .
+
+res:exec_cd398805adca_cleanedData_field_temp_median
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_cleanedData_field_temp ;
+    dqv:isMeasurementOf beam:median ;
+    dqv:value "0.5"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_02_cleanSelectFeatures .
+
+res:exec_cd398805adca_cleanedData_field_atemp
+    a cr:Field ;
+    sc:name "atemp" ;
+    cr:dataType sc:Float .
+
+res:exec_cd398805adca_cleanedData_field_atemp_missingValues
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_cleanedData_field_atemp ;
+    dqv:isMeasurementOf beam:missingValues ;
+    dqv:value "0"^^xsd:integer ;
+    prov:wasGeneratedBy res:exec_cd398805adca_02_cleanSelectFeatures .
+
+res:exec_cd398805adca_cleanedData_field_atemp_mean
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_cleanedData_field_atemp ;
+    dqv:isMeasurementOf beam:mean ;
+    dqv:value "0.4757751021347604"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_02_cleanSelectFeatures .
+
+res:exec_cd398805adca_cleanedData_field_atemp_median
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_cleanedData_field_atemp ;
+    dqv:isMeasurementOf beam:median ;
+    dqv:value "0.4848"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_02_cleanSelectFeatures .
+
+res:exec_cd398805adca_cleanedData_field_hum
+    a cr:Field ;
+    sc:name "hum" ;
+    cr:dataType sc:Float .
+
+res:exec_cd398805adca_cleanedData_field_hum_missingValues
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_cleanedData_field_hum ;
+    dqv:isMeasurementOf beam:missingValues ;
+    dqv:value "0"^^xsd:integer ;
+    prov:wasGeneratedBy res:exec_cd398805adca_02_cleanSelectFeatures .
+
+res:exec_cd398805adca_cleanedData_field_hum_mean
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_cleanedData_field_hum ;
+    dqv:isMeasurementOf beam:mean ;
+    dqv:value "0.6272288394038783"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_02_cleanSelectFeatures .
+
+res:exec_cd398805adca_cleanedData_field_hum_median
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_cleanedData_field_hum ;
+    dqv:isMeasurementOf beam:median ;
+    dqv:value "0.63"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_02_cleanSelectFeatures .
+
+res:exec_cd398805adca_cleanedData_field_windspeed
+    a cr:Field ;
+    sc:name "windspeed" ;
+    cr:dataType sc:Float .
+
+res:exec_cd398805adca_cleanedData_field_windspeed_missingValues
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_cleanedData_field_windspeed ;
+    dqv:isMeasurementOf beam:missingValues ;
+    dqv:value "0"^^xsd:integer ;
+    prov:wasGeneratedBy res:exec_cd398805adca_02_cleanSelectFeatures .
+
+res:exec_cd398805adca_cleanedData_field_windspeed_mean
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_cleanedData_field_windspeed ;
+    dqv:isMeasurementOf beam:mean ;
+    dqv:value "0.1900976063064618"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_02_cleanSelectFeatures .
+
+res:exec_cd398805adca_cleanedData_field_windspeed_median
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_cleanedData_field_windspeed ;
+    dqv:isMeasurementOf beam:median ;
+    dqv:value "0.194"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_02_cleanSelectFeatures .
+
+res:exec_cd398805adca_cleanedData_field_cnt
+    a cr:Field ;
+    sc:name "cnt" ;
+    cr:dataType sc:Integer .
+
+res:exec_cd398805adca_cleanedData_field_cnt_missingValues
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_cleanedData_field_cnt ;
+    dqv:isMeasurementOf beam:missingValues ;
+    dqv:value "0"^^xsd:integer ;
+    prov:wasGeneratedBy res:exec_cd398805adca_02_cleanSelectFeatures .
+
+res:exec_cd398805adca_cleanedData_field_cnt_mean
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_cleanedData_field_cnt ;
+    dqv:isMeasurementOf beam:mean ;
+    dqv:value "189.46308763450142"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_02_cleanSelectFeatures .
+
+res:exec_cd398805adca_cleanedData_field_cnt_median
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_cleanedData_field_cnt ;
+    dqv:isMeasurementOf beam:median ;
+    dqv:value "142.0"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_02_cleanSelectFeatures .
+
+res:exec_cd398805adca_03_engineerDomainFeatures
+    a prov:Activity, pplan:Activity ;
+    rdfs:label "Engineer Domain Features"@en ;
+    pplan:correspondsToStep res:engineerDomainFeatures ;
+    prov:startedAtTime "2026-12-14T19:47:43+01:00"^^xsd:dateTime ;
+    prov:endedAtTime "2026-12-14T19:47:43+01:00"^^xsd:dateTime ;
+    beam:cpuSeconds "0.0"^^xsd:decimal ;
+    prov:used res:exec_cd398805adca_cleanedData ;
+    prov:wasAssociatedWith res:student_b, res:exec_cd398805adca_environment ;
+    rdfs:comment "phase: data_preparation; status: ok"@en ;
+    rdfs:comment "Engineered hr_sin, hr_cos, workingday_rush_hour, temp_atemp_diff, and temp_hum_ratio in prepared_data from cleaned_data."@en .
+
+res:exec_cd398805adca_preparedData
+    a prov:Entity, pplan:Entity, sc:Dataset ;
+    pplan:correspondsToVariable res:preparedData ;
+    prov:wasGeneratedBy res:exec_cd398805adca_03_engineerDomainFeatures ;
+    prov:wasDerivedFrom res:exec_cd398805adca_cleanedData ;
+    prov:generatedAtTime "2026-12-14T19:47:43+01:00"^^xsd:dateTime ;
+    cr:recordSet res:exec_cd398805adca_preparedData_records ;
+    sc:sha256 "d3b5a5a53f5dc0c39a43dbf46540fbb99df79088f318fea899f64800379c77c4" .
+
+res:exec_cd398805adca_preparedData_records
+    a cr:RecordSet ;
+    cr:field res:exec_cd398805adca_preparedData_field_season, res:exec_cd398805adca_preparedData_field_yr, res:exec_cd398805adca_preparedData_field_mnth, res:exec_cd398805adca_preparedData_field_hr, res:exec_cd398805adca_preparedData_field_holiday, res:exec_cd398805adca_preparedData_field_weekday, res:exec_cd398805adca_preparedData_field_workingday, res:exec_cd398805adca_preparedData_field_weathersit, res:exec_cd398805adca_preparedData_field_temp, res:exec_cd398805adca_preparedData_field_atemp, res:exec_cd398805adca_preparedData_field_hum, res:exec_cd398805adca_preparedData_field_windspeed, res:exec_cd398805adca_preparedData_field_cnt, res:exec_cd398805adca_preparedData_field_hr_sin, res:exec_cd398805adca_preparedData_field_hr_cos, res:exec_cd398805adca_preparedData_field_workingday_rush_hour, res:exec_cd398805adca_preparedData_field_temp_atemp_diff, res:exec_cd398805adca_preparedData_field_temp_hum_ratio .
+
+res:exec_cd398805adca_preparedData_records_rowCount
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_preparedData_records ;
+    dqv:isMeasurementOf beam:rowCount ;
+    dqv:value "17379"^^xsd:integer ;
+    prov:wasGeneratedBy res:exec_cd398805adca_03_engineerDomainFeatures .
+
+res:exec_cd398805adca_preparedData_field_season
+    a cr:Field ;
+    sc:name "season" ;
+    cr:dataType sc:Integer .
+
+res:exec_cd398805adca_preparedData_field_season_missingValues
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_preparedData_field_season ;
+    dqv:isMeasurementOf beam:missingValues ;
+    dqv:value "0"^^xsd:integer ;
+    prov:wasGeneratedBy res:exec_cd398805adca_03_engineerDomainFeatures .
+
+res:exec_cd398805adca_preparedData_field_season_mean
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_preparedData_field_season ;
+    dqv:isMeasurementOf beam:mean ;
+    dqv:value "2.5016399102364923"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_03_engineerDomainFeatures .
+
+res:exec_cd398805adca_preparedData_field_season_median
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_preparedData_field_season ;
+    dqv:isMeasurementOf beam:median ;
+    dqv:value "3.0"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_03_engineerDomainFeatures .
+
+res:exec_cd398805adca_preparedData_field_yr
+    a cr:Field ;
+    sc:name "yr" ;
+    cr:dataType sc:Integer .
+
+res:exec_cd398805adca_preparedData_field_yr_missingValues
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_preparedData_field_yr ;
+    dqv:isMeasurementOf beam:missingValues ;
+    dqv:value "0"^^xsd:integer ;
+    prov:wasGeneratedBy res:exec_cd398805adca_03_engineerDomainFeatures .
+
+res:exec_cd398805adca_preparedData_field_yr_mean
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_preparedData_field_yr ;
+    dqv:isMeasurementOf beam:mean ;
+    dqv:value "0.5025605615973301"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_03_engineerDomainFeatures .
+
+res:exec_cd398805adca_preparedData_field_yr_median
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_preparedData_field_yr ;
+    dqv:isMeasurementOf beam:median ;
+    dqv:value "1.0"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_03_engineerDomainFeatures .
+
+res:exec_cd398805adca_preparedData_field_mnth
+    a cr:Field ;
+    sc:name "mnth" ;
+    cr:dataType sc:Integer .
+
+res:exec_cd398805adca_preparedData_field_mnth_missingValues
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_preparedData_field_mnth ;
+    dqv:isMeasurementOf beam:missingValues ;
+    dqv:value "0"^^xsd:integer ;
+    prov:wasGeneratedBy res:exec_cd398805adca_03_engineerDomainFeatures .
+
+res:exec_cd398805adca_preparedData_field_mnth_mean
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_preparedData_field_mnth ;
+    dqv:isMeasurementOf beam:mean ;
+    dqv:value "6.537775476149376"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_03_engineerDomainFeatures .
+
+res:exec_cd398805adca_preparedData_field_mnth_median
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_preparedData_field_mnth ;
+    dqv:isMeasurementOf beam:median ;
+    dqv:value "7.0"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_03_engineerDomainFeatures .
+
+res:exec_cd398805adca_preparedData_field_hr
+    a cr:Field ;
+    sc:name "hr" ;
+    cr:dataType sc:Integer .
+
+res:exec_cd398805adca_preparedData_field_hr_missingValues
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_preparedData_field_hr ;
+    dqv:isMeasurementOf beam:missingValues ;
+    dqv:value "0"^^xsd:integer ;
+    prov:wasGeneratedBy res:exec_cd398805adca_03_engineerDomainFeatures .
+
+res:exec_cd398805adca_preparedData_field_hr_mean
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_preparedData_field_hr ;
+    dqv:isMeasurementOf beam:mean ;
+    dqv:value "11.546751826917545"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_03_engineerDomainFeatures .
+
+res:exec_cd398805adca_preparedData_field_hr_median
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_preparedData_field_hr ;
+    dqv:isMeasurementOf beam:median ;
+    dqv:value "12.0"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_03_engineerDomainFeatures .
+
+res:exec_cd398805adca_preparedData_field_holiday
+    a cr:Field ;
+    sc:name "holiday" ;
+    cr:dataType sc:Integer .
+
+res:exec_cd398805adca_preparedData_field_holiday_missingValues
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_preparedData_field_holiday ;
+    dqv:isMeasurementOf beam:missingValues ;
+    dqv:value "0"^^xsd:integer ;
+    prov:wasGeneratedBy res:exec_cd398805adca_03_engineerDomainFeatures .
+
+res:exec_cd398805adca_preparedData_field_holiday_mean
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_preparedData_field_holiday ;
+    dqv:isMeasurementOf beam:mean ;
+    dqv:value "0.028770355026181024"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_03_engineerDomainFeatures .
+
+res:exec_cd398805adca_preparedData_field_holiday_median
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_preparedData_field_holiday ;
+    dqv:isMeasurementOf beam:median ;
+    dqv:value "0.0"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_03_engineerDomainFeatures .
+
+res:exec_cd398805adca_preparedData_field_weekday
+    a cr:Field ;
+    sc:name "weekday" ;
+    cr:dataType sc:Integer .
+
+res:exec_cd398805adca_preparedData_field_weekday_missingValues
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_preparedData_field_weekday ;
+    dqv:isMeasurementOf beam:missingValues ;
+    dqv:value "0"^^xsd:integer ;
+    prov:wasGeneratedBy res:exec_cd398805adca_03_engineerDomainFeatures .
+
+res:exec_cd398805adca_preparedData_field_weekday_mean
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_preparedData_field_weekday ;
+    dqv:isMeasurementOf beam:mean ;
+    dqv:value "3.003682605443351"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_03_engineerDomainFeatures .
+
+res:exec_cd398805adca_preparedData_field_weekday_median
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_preparedData_field_weekday ;
+    dqv:isMeasurementOf beam:median ;
+    dqv:value "3.0"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_03_engineerDomainFeatures .
+
+res:exec_cd398805adca_preparedData_field_workingday
+    a cr:Field ;
+    sc:name "workingday" ;
+    cr:dataType sc:Integer .
+
+res:exec_cd398805adca_preparedData_field_workingday_missingValues
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_preparedData_field_workingday ;
+    dqv:isMeasurementOf beam:missingValues ;
+    dqv:value "0"^^xsd:integer ;
+    prov:wasGeneratedBy res:exec_cd398805adca_03_engineerDomainFeatures .
+
+res:exec_cd398805adca_preparedData_field_workingday_mean
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_preparedData_field_workingday ;
+    dqv:isMeasurementOf beam:mean ;
+    dqv:value "0.6827205247712756"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_03_engineerDomainFeatures .
+
+res:exec_cd398805adca_preparedData_field_workingday_median
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_preparedData_field_workingday ;
+    dqv:isMeasurementOf beam:median ;
+    dqv:value "1.0"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_03_engineerDomainFeatures .
+
+res:exec_cd398805adca_preparedData_field_weathersit
+    a cr:Field ;
+    sc:name "weathersit" ;
+    cr:dataType sc:Integer .
+
+res:exec_cd398805adca_preparedData_field_weathersit_missingValues
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_preparedData_field_weathersit ;
+    dqv:isMeasurementOf beam:missingValues ;
+    dqv:value "0"^^xsd:integer ;
+    prov:wasGeneratedBy res:exec_cd398805adca_03_engineerDomainFeatures .
+
+res:exec_cd398805adca_preparedData_field_weathersit_mean
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_preparedData_field_weathersit ;
+    dqv:isMeasurementOf beam:mean ;
+    dqv:value "1.425283387997008"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_03_engineerDomainFeatures .
+
+res:exec_cd398805adca_preparedData_field_weathersit_median
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_preparedData_field_weathersit ;
+    dqv:isMeasurementOf beam:median ;
+    dqv:value "1.0"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_03_engineerDomainFeatures .
+
+res:exec_cd398805adca_preparedData_field_temp
+    a cr:Field ;
+    sc:name "temp" ;
+    cr:dataType sc:Float .
+
+res:exec_cd398805adca_preparedData_field_temp_missingValues
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_preparedData_field_temp ;
+    dqv:isMeasurementOf beam:missingValues ;
+    dqv:value "0"^^xsd:integer ;
+    prov:wasGeneratedBy res:exec_cd398805adca_03_engineerDomainFeatures .
+
+res:exec_cd398805adca_preparedData_field_temp_mean
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_preparedData_field_temp ;
+    dqv:isMeasurementOf beam:mean ;
+    dqv:value "0.4969871684216583"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_03_engineerDomainFeatures .
+
+res:exec_cd398805adca_preparedData_field_temp_median
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_preparedData_field_temp ;
+    dqv:isMeasurementOf beam:median ;
+    dqv:value "0.5"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_03_engineerDomainFeatures .
+
+res:exec_cd398805adca_preparedData_field_atemp
+    a cr:Field ;
+    sc:name "atemp" ;
+    cr:dataType sc:Float .
+
+res:exec_cd398805adca_preparedData_field_atemp_missingValues
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_preparedData_field_atemp ;
+    dqv:isMeasurementOf beam:missingValues ;
+    dqv:value "0"^^xsd:integer ;
+    prov:wasGeneratedBy res:exec_cd398805adca_03_engineerDomainFeatures .
+
+res:exec_cd398805adca_preparedData_field_atemp_mean
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_preparedData_field_atemp ;
+    dqv:isMeasurementOf beam:mean ;
+    dqv:value "0.4757751021347604"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_03_engineerDomainFeatures .
+
+res:exec_cd398805adca_preparedData_field_atemp_median
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_preparedData_field_atemp ;
+    dqv:isMeasurementOf beam:median ;
+    dqv:value "0.4848"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_03_engineerDomainFeatures .
+
+res:exec_cd398805adca_preparedData_field_hum
+    a cr:Field ;
+    sc:name "hum" ;
+    cr:dataType sc:Float .
+
+res:exec_cd398805adca_preparedData_field_hum_missingValues
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_preparedData_field_hum ;
+    dqv:isMeasurementOf beam:missingValues ;
+    dqv:value "0"^^xsd:integer ;
+    prov:wasGeneratedBy res:exec_cd398805adca_03_engineerDomainFeatures .
+
+res:exec_cd398805adca_preparedData_field_hum_mean
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_preparedData_field_hum ;
+    dqv:isMeasurementOf beam:mean ;
+    dqv:value "0.6272288394038783"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_03_engineerDomainFeatures .
+
+res:exec_cd398805adca_preparedData_field_hum_median
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_preparedData_field_hum ;
+    dqv:isMeasurementOf beam:median ;
+    dqv:value "0.63"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_03_engineerDomainFeatures .
+
+res:exec_cd398805adca_preparedData_field_windspeed
+    a cr:Field ;
+    sc:name "windspeed" ;
+    cr:dataType sc:Float .
+
+res:exec_cd398805adca_preparedData_field_windspeed_missingValues
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_preparedData_field_windspeed ;
+    dqv:isMeasurementOf beam:missingValues ;
+    dqv:value "0"^^xsd:integer ;
+    prov:wasGeneratedBy res:exec_cd398805adca_03_engineerDomainFeatures .
+
+res:exec_cd398805adca_preparedData_field_windspeed_mean
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_preparedData_field_windspeed ;
+    dqv:isMeasurementOf beam:mean ;
+    dqv:value "0.1900976063064618"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_03_engineerDomainFeatures .
+
+res:exec_cd398805adca_preparedData_field_windspeed_median
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_preparedData_field_windspeed ;
+    dqv:isMeasurementOf beam:median ;
+    dqv:value "0.194"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_03_engineerDomainFeatures .
+
+res:exec_cd398805adca_preparedData_field_cnt
+    a cr:Field ;
+    sc:name "cnt" ;
+    cr:dataType sc:Integer .
+
+res:exec_cd398805adca_preparedData_field_cnt_missingValues
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_preparedData_field_cnt ;
+    dqv:isMeasurementOf beam:missingValues ;
+    dqv:value "0"^^xsd:integer ;
+    prov:wasGeneratedBy res:exec_cd398805adca_03_engineerDomainFeatures .
+
+res:exec_cd398805adca_preparedData_field_cnt_mean
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_preparedData_field_cnt ;
+    dqv:isMeasurementOf beam:mean ;
+    dqv:value "189.46308763450142"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_03_engineerDomainFeatures .
+
+res:exec_cd398805adca_preparedData_field_cnt_median
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_preparedData_field_cnt ;
+    dqv:isMeasurementOf beam:median ;
+    dqv:value "142.0"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_03_engineerDomainFeatures .
+
+res:exec_cd398805adca_preparedData_field_hr_sin
+    a cr:Field ;
+    sc:name "hr_sin" ;
+    cr:dataType sc:Float .
+
+res:exec_cd398805adca_preparedData_field_hr_sin_missingValues
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_preparedData_field_hr_sin ;
+    dqv:isMeasurementOf beam:missingValues ;
+    dqv:value "0"^^xsd:integer ;
+    prov:wasGeneratedBy res:exec_cd398805adca_03_engineerDomainFeatures .
+
+res:exec_cd398805adca_preparedData_field_hr_sin_mean
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_preparedData_field_hr_sin ;
+    dqv:isMeasurementOf beam:mean ;
+    dqv:value "-0.004508617489296815"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_03_engineerDomainFeatures .
+
+res:exec_cd398805adca_preparedData_field_hr_sin_median
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_preparedData_field_hr_sin ;
+    dqv:isMeasurementOf beam:median ;
+    dqv:value "0.0"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_03_engineerDomainFeatures .
+
+res:exec_cd398805adca_preparedData_field_hr_cos
+    a cr:Field ;
+    sc:name "hr_cos" ;
+    cr:dataType sc:Float .
+
+res:exec_cd398805adca_preparedData_field_hr_cos_missingValues
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_preparedData_field_hr_cos ;
+    dqv:isMeasurementOf beam:missingValues ;
+    dqv:value "0"^^xsd:integer ;
+    prov:wasGeneratedBy res:exec_cd398805adca_03_engineerDomainFeatures .
+
+res:exec_cd398805adca_preparedData_field_hr_cos_mean
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_preparedData_field_hr_cos ;
+    dqv:isMeasurementOf beam:mean ;
+    dqv:value "-0.003345887123100764"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_03_engineerDomainFeatures .
+
+res:exec_cd398805adca_preparedData_field_hr_cos_median
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_preparedData_field_hr_cos ;
+    dqv:isMeasurementOf beam:median ;
+    dqv:value "-0.00000000000000018369701987210297"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_03_engineerDomainFeatures .
+
+res:exec_cd398805adca_preparedData_field_workingday_rush_hour
+    a cr:Field ;
+    sc:name "workingday_rush_hour" ;
+    cr:dataType sc:Integer .
+
+res:exec_cd398805adca_preparedData_field_workingday_rush_hour_missingValues
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_preparedData_field_workingday_rush_hour ;
+    dqv:isMeasurementOf beam:missingValues ;
+    dqv:value "0"^^xsd:integer ;
+    prov:wasGeneratedBy res:exec_cd398805adca_03_engineerDomainFeatures .
+
+res:exec_cd398805adca_preparedData_field_workingday_rush_hour_mean
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_preparedData_field_workingday_rush_hour ;
+    dqv:isMeasurementOf beam:mean ;
+    dqv:value "0.171643938086196"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_03_engineerDomainFeatures .
+
+res:exec_cd398805adca_preparedData_field_workingday_rush_hour_median
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_preparedData_field_workingday_rush_hour ;
+    dqv:isMeasurementOf beam:median ;
+    dqv:value "0.0"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_03_engineerDomainFeatures .
+
+res:exec_cd398805adca_preparedData_field_temp_atemp_diff
+    a cr:Field ;
+    sc:name "temp_atemp_diff" ;
+    cr:dataType sc:Float .
+
+res:exec_cd398805adca_preparedData_field_temp_atemp_diff_missingValues
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_preparedData_field_temp_atemp_diff ;
+    dqv:isMeasurementOf beam:missingValues ;
+    dqv:value "0"^^xsd:integer ;
+    prov:wasGeneratedBy res:exec_cd398805adca_03_engineerDomainFeatures .
+
+res:exec_cd398805adca_preparedData_field_temp_atemp_diff_mean
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_preparedData_field_temp_atemp_diff ;
+    dqv:isMeasurementOf beam:mean ;
+    dqv:value "0.021212066286897993"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_03_engineerDomainFeatures .
+
+res:exec_cd398805adca_preparedData_field_temp_atemp_diff_median
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_preparedData_field_temp_atemp_diff ;
+    dqv:isMeasurementOf beam:median ;
+    dqv:value "0.020000000000000018"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_03_engineerDomainFeatures .
+
+res:exec_cd398805adca_preparedData_field_temp_hum_ratio
+    a cr:Field ;
+    sc:name "temp_hum_ratio" ;
+    cr:dataType sc:Float .
+
+res:exec_cd398805adca_preparedData_field_temp_hum_ratio_missingValues
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_preparedData_field_temp_hum_ratio ;
+    dqv:isMeasurementOf beam:missingValues ;
+    dqv:value "0"^^xsd:integer ;
+    prov:wasGeneratedBy res:exec_cd398805adca_03_engineerDomainFeatures .
+
+res:exec_cd398805adca_preparedData_field_temp_hum_ratio_mean
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_preparedData_field_temp_hum_ratio ;
+    dqv:isMeasurementOf beam:mean ;
+    dqv:value "0.8982438586643807"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_03_engineerDomainFeatures .
+
+res:exec_cd398805adca_preparedData_field_temp_hum_ratio_median
+    a dqv:QualityMeasurement ;
+    dqv:computedOn res:exec_cd398805adca_preparedData_field_temp_hum_ratio ;
+    dqv:isMeasurementOf beam:median ;
+    dqv:value "0.761904761904762"^^xsd:decimal ;
+    prov:wasGeneratedBy res:exec_cd398805adca_03_engineerDomainFeatures .
+
+res:exec_cd398805adca_04_splitData
+    a prov:Activity, pplan:Activity ;
+    rdfs:label "Split Data"@en ;
+    pplan:correspondsToStep res:splitData ;
+    prov:startedAtTime "2026-12-14T19:47:46+01:00"^^xsd:dateTime ;
+    prov:endedAtTime "2026-12-14T19:47:46+01:00"^^xsd:dateTime ;
+    beam:cpuSeconds "0.0"^^xsd:decimal ;
+    prov:used res:exec_cd398805adca_preparedData ;
+    prov:wasAssociatedWith res:student_a, res:exec_cd398805adca_environment ;
+    rdfs:comment "phase: data_preparation; status: ok"@en ;
+    rdfs:comment "Created chronological 70/15/15 train, validation, and test splits from prepared_data without shuffling to preserve hourly time-series ordering."@en .
+
+res:exec_cd398805adca_trainValTestSplits
+    a prov:Entity, pplan:Entity ;
+    pplan:correspondsToVariable res:trainValTestSplits ;
+    prov:wasGeneratedBy res:exec_cd398805adca_04_splitData ;
+    prov:wasDerivedFrom res:exec_cd398805adca_preparedData ;
+    prov:generatedAtTime "2026-12-14T19:47:46+01:00"^^xsd:dateTime ;
+    sc:sha256 "e454f8907b80029af1d520dcd2b0adf50bc5a1123b5e646ab6723835fd5c1079" .
+
+res:exec_cd398805adca_05_trainTuneModel
+    a prov:Activity, pplan:Activity ;
+    rdfs:label "Train & Tune Model"@en ;
+    pplan:correspondsToStep res:trainTuneModel ;
+    prov:startedAtTime "2026-12-14T19:47:46+01:00"^^xsd:dateTime ;
+    prov:endedAtTime "2026-12-14T19:47:46+01:00"^^xsd:dateTime ;
+    beam:cpuSeconds "0.0"^^xsd:decimal ;
+    prov:used res:exec_cd398805adca_trainValTestSplits ;
+    prov:wasAssociatedWith res:exec_cd398805adca_environment ;
+    rdfs:comment "phase: modeling; status: ok"@en .
+
+res:exec_cd398805adca_06_evaluateModel
+    a prov:Activity, pplan:Activity ;
+    rdfs:label "Evaluate Model"@en ;
+    pplan:correspondsToStep res:evaluateModel ;
+    prov:startedAtTime "2026-12-14T19:47:47+01:00"^^xsd:dateTime ;
+    prov:endedAtTime "2026-12-14T19:47:47+01:00"^^xsd:dateTime ;
+    beam:cpuSeconds "0.0"^^xsd:decimal ;
+    prov:wasAssociatedWith res:exec_cd398805adca_environment ;
+    rdfs:comment "phase: evaluation; status: ok"@en .
+
+res:exec_cd398805adca_07_deploymentAssessment
+    a prov:Activity, pplan:Activity ;
+    rdfs:label "Deployment Assessment"@en ;
+    pplan:correspondsToStep res:deploymentAssessment ;
+    prov:startedAtTime "2026-12-14T19:47:49+01:00"^^xsd:dateTime ;
+    prov:endedAtTime "2026-12-14T19:47:49+01:00"^^xsd:dateTime ;
+    beam:cpuSeconds "0.0"^^xsd:decimal ;
+    prov:wasAssociatedWith res:exec_cd398805adca_environment ;
+    rdfs:comment "phase: deployment; status: ok"@en .
+
+res:exec_cd398805adca_compile_results
+    a prov:Activity ;
+    rdfs:label "Compile results"@en ;
+    prov:startedAtTime "2026-12-14T19:47:51+01:00"^^xsd:dateTime ;
+    prov:endedAtTime "2026-12-14T19:47:51+01:00"^^xsd:dateTime ;
+    beam:cpuSeconds "0.0"^^xsd:decimal ;
+    prov:used res:exec_cd398805adca_exploredData, res:exec_cd398805adca_cleanedData, res:exec_cd398805adca_preparedData, res:exec_cd398805adca_trainValTestSplits ;
+    prov:wasAssociatedWith res:exec_cd398805adca_environment ;
+    rdfs:comment "phase: -; status: ok"@en .
+
